@@ -55,3 +55,5 @@ Google Cloud (Nube de Google) es una plataforma que ha reunido todas las aplicac
 # Bibliografía
 * https://www.hiberus.com/crecemos-contigo/amazon-web-services-aws-que-es-y-que-ofrece/
 * https://cloud.google.com/docs/overview/cloud-platform-services?hl=es
+* https://cloud.google.com/
+* https://aws.amazon.com/es/
