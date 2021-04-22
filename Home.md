@@ -20,7 +20,20 @@ Los principales servicios de almacenamiento de datos de AWS son:
 * EFS
 * Glacier
 ### Productos Amazon Cloud 
+![](https://github.com/PlataformasWeb-P-AA2021/talle02-davisalex22/blob/main/Amazon.PNG)
 ## Servicio en la nube Google
-
+Google Cloud (Nube de Google) es una plataforma que ha reunido todas las aplicaciones de desarrollo web que Google estaba ofreciendo por separado. Es utilizada para crear ciertos tipos de soluciones a través de la tecnología almacenada en la nube y permite por ejemplo destacar la rapidez y la escalabilidad de su infraestructura en las aplicaciones del buscador.
+### Carácterísticas
+* Provee también de resultados de búsqueda en milisegundos.
+* Posee espacio de almacenamiento para más de 400 millones de usuarios del Gmail.
+* La red global utilizada por Google Cloud Platform está abastecida por fibra óptica y conecta con todos los rincones del planeta. Usar esta plataforma significa tener acceso a todas las innovaciones de Google.
+### Servicios Google Cloud
+* Procesamiento y hosting
+* Almacenamiento
+* Bases de datos
+* Herramientas de redes
+* Macrodatos
+* Aprendizaje automático
+### Productos Google Cloud
 # Bibliografía
 * https://www.hiberus.com/crecemos-contigo/amazon-web-services-aws-que-es-y-que-ofrece/
